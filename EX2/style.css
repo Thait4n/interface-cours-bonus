@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Header et footer */
+header, footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  padding: 10px;
+}
+
+
+.conteneur {
+  display: flex;
+}
+
+.menu-gauche, .menu-droit {
+  width: 200px;
+  background-color: #666;
+  color: white;
+  padding: 20px;
+}
+
+main {
+  flex: 1;
+  background-color: white;
+  padding: 20px;
+}
+
+
+nav h2 {
+  font-size: 18px;
+  text-decoration: underline;
+}
+
+nav ul {
+  list-style: none;
+  padding-left: 20px;
+}
+
+nav a {
+  color: white;
+}
+
+main h2 {
+  border-bottom: 1px solid black;
+}

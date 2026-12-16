@@ -1,0 +1,7 @@
+Nom : Nemorin
+Prénom : Erthan
+
+J'ai eu des difficultés lors du moment ou il fallait que je fasse le lien entre la page html
+et css, j'avais oublié certaines balises aussi et la balise pour mettre un lien internet ne fonctionnait pas à un moment
+
+J'avais des problèmes avec le placement des éléments sur la page 2 ou le css ne fonctionnait pas...
